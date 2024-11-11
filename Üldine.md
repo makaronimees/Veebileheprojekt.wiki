@@ -1,1 +1,0 @@
-Varjupaikade MTÜ veebilehe mitteametlik laiend. 
