@@ -1,1 +1,1 @@
-Welcome to the Veebileheprojekt wiki!
+Varjupaikade MTÜ veebilehe mitteametlik laiend. 
